@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+myenv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Model files (optional)
+# *.pkl
+# *.h5
