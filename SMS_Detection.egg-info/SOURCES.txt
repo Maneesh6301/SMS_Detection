@@ -1,0 +1,7 @@
+README.md
+setup.py
+SMS_Detection.egg-info/PKG-INFO
+SMS_Detection.egg-info/SOURCES.txt
+SMS_Detection.egg-info/dependency_links.txt
+SMS_Detection.egg-info/requires.txt
+SMS_Detection.egg-info/top_level.txt
