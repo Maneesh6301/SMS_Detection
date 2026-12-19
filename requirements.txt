@@ -4,6 +4,9 @@ matplotlib
 seaborn
 tensorflow
 scikit-learn
+uvicorn
+fastapi
+
 
 
 
